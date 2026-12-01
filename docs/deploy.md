@@ -1,6 +1,6 @@
 # 部署说明 / Deployment
 
-本文件是部署方法，不是部署记录。截至 2026-11-27，**尚未在任何平台实际部署**；本地静态兼容检查的结果见 `docs/progress.md`。
+本文件是部署方法。实际部署：2026-11-27 已部署到 GitHub Pages，地址 https://isanae233.github.io/protocol-ghost/ （仓库 https://github.com/iSanae233/protocol-ghost）。Cloudflare Pages 尚未部署。检查结果见 `docs/progress.md`。
 
 ## 构建产物
 

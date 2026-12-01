@@ -1,4 +1,14 @@
 # 进度记录
+## 2026-11-27：部署到 GitHub Pages
+- 仓库：https://github.com/iSanae233/protocol-ghost（公开）。在线地址：https://isanae233.github.io/protocol-ghost/
+- 用 `gh` 把仓库的 Pages 来源设为 GitHub Actions，推送 `main` 后工作流首次运行成功：类型检查、测试、构建、资源路径检查、部署全部通过。
+- 推送时遇到两处问题：
+  - 仓库是 SHA-256 格式，本地改用 `git init --object-format=sha256`；
+  - 账号开启了邮箱隐私保护，提交作者改为 GitHub 的 noreply 地址（只写在本仓库的 git 配置里，没有改全局配置）。
+- 在线地址上的检查：
+  - `shoot.mjs` 中文、英文各完整通关一次，请求全部同源，无页面报错。中文第一次在“刷新后保留进度”一步因页面请求超时（ERR_TIMED_OUT，本机网络）失败，重跑通过。
+  - `layout-check.mjs` 无裁切；`a11y-check.mjs` 键盘通关第一天、焦点全部可见。
+- Cloudflare Pages 未部署。
 ## 2026-11-27：定稿 1.0.0
 - 版本号改为 1.0.0（`package.json`、`package-lock.json`）。
 - 演示视频脚本按十天重写：第 1 天完整演示，其余九天按对照两两快切（4↔10、1↔7、8 与 9、5 与 6）；结局需用十天都玩过的浏览器配置单独录。

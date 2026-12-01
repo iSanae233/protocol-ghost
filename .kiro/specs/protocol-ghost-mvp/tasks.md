@@ -53,10 +53,10 @@
 - [ ] 18f. 按试玩指南找 3–5 位真人试玩并记录结果
 ## M7：交付
 
-- [x] 23. GitHub Pages 工作流（最小权限、固定 SHA、构建前测试）—— **未实际运行**
+- [x] 23. GitHub Pages 工作流（最小权限、固定 SHA、构建前测试）—— 2026-11-27 首次运行成功（类型检查、测试、构建、资源路径检查、部署全部通过）
 - [x] 24. 部署说明 `docs/deploy.md`、英文 README、演示视频脚本 `docs/demo-script.md`、Kiro 使用记录 `docs/kiro-usage.md`
 - [x] 25. Kiro Hook：每轮结束运行类型检查与逻辑测试（`.kiro/hooks/check-on-stop.json`）—— **下次会话启动后才生效，触发情况待记录**
 - [x] 26. 填写 LICENSE 里的版权所有者（Sanae，GitHub：iSanae233）
-- [ ] 27. 推送公开仓库并在 GitHub Pages / Cloudflare Pages 实际部署；在线地址上重跑 `shoot.mjs`
+- [x] 27. 推送公开仓库并在 GitHub Pages 实际部署；在线地址上重跑 `shoot.mjs`（中英文）、`layout-check.mjs`、`a11y-check.mjs`，全部通过。Cloudflare Pages 未部署
 - [ ] 28. 录制约 3 分钟的演示视频并上传
 - [ ] 29. 按届时官方规则逐条核对提交要求
