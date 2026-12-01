@@ -1,0 +1,34 @@
+{
+  "name": "protocol-ghost",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A haunted-home network troubleshooting puzzle for the browser (Kiroween Costume Contest).",
+  "homepage": "https://isanae233.github.io/protocol-ghost/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iSanae233/protocol-ghost.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:ghpages": "BASE_PATH=/protocol-ghost-test/ vite build --outDir dist-ghpages",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest --run",
+    "check:base": "node scripts/check-base.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.1"
+  }
+}

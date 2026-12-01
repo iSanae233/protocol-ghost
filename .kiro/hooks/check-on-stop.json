@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Typecheck and logic tests on stop",
+      "trigger": "Stop",
+      "description": "When the agent finishes a turn, run the project's real type check and deterministic game-logic tests. Checks only: no file changes, no commit/push/deploy, no security scan, no watch mode.",
+      "action": {
+        "type": "command",
+        "command": "npx tsc --noEmit && npx vitest --run --reporter=dot",
+        "timeout": 180
+      }
+    }
+  ]
+}

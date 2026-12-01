@@ -1,0 +1,5 @@
+node_modules
+dist
+dist-ghpages
+*.tsbuildinfo
+.DS_Store
