@@ -126,6 +126,7 @@ try {
     );
   console.log(`WAV 已写到 ${OUT}/`);
 } catch (e) {
+  process.exitCode = 1;
   console.error('FAILED', e.message);
 } finally {
   ws?.close();

@@ -171,6 +171,7 @@ try {
   console.log('problems:', problems.length ? problems : 'none');
   console.log('DONE');
 } catch (e) {
+  process.exitCode = 1;
   console.error('FAILED', e.message);
   console.log('clipped so far:', JSON.stringify(report, null, 1));
   await shot('zz-failure').catch(() => {});

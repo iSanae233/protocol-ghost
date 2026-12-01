@@ -520,8 +520,10 @@ try {
   const foreign = requests.filter((u) => !u.startsWith(new URL(URL_).origin) && !u.startsWith('data:'));
   console.log('requests:', requests.length, 'non-same-origin:', foreign);
   console.log('problems:', problems.length ? problems : 'none');
+  if (foreign.length || problems.length) throw new Error('Unexpected network requests or browser errors');
   console.log('ALL PASSED');
 } catch (e) {
+  process.exitCode = 1;
   console.error('FAILED', e.message);
   console.log('problems:', problems);
   await shot('zz-failure').catch(() => {});

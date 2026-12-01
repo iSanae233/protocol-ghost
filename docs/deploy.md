@@ -1,6 +1,6 @@
 # 部署说明 / Deployment
 
-本文件是部署方法。实际部署：2026-11-27 已部署到 GitHub Pages，地址 https://isanae233.github.io/protocol-ghost/ （仓库 https://github.com/iSanae233/protocol-ghost）。Cloudflare Pages 尚未部署。检查结果见 `docs/progress.md`。
+正式托管平台为 GitHub Pages，2026-11-27 已完成首次部署，地址 https://isanae233.github.io/protocol-ghost/ （仓库 https://github.com/iSanae233/protocol-ghost）。检查结果见 `docs/progress.md`。
 
 ## 构建产物
 
@@ -25,14 +25,6 @@
 
 如果使用用户站点（`<user>.github.io` 仓库）或自定义域名，把工作流里的 `BASE_PATH` 改成 `/`。
 
-## Cloudflare Pages（根路径）
-
-1. Cloudflare 控制台 → **Workers & Pages → Create → Pages → Connect to Git**，选择仓库。
-2. Framework preset：None（或 Vite）。
-3. Build command：`npm run build`
-4. Build output directory：`dist`
-5. 环境变量：不需要设置 `BASE_PATH`（默认 `/`）。
-
 ## 部署后的检查
 
 ```bash
@@ -52,4 +44,4 @@ cd /tmp/ghroot && python3 -m http.server 4190          # 子路径：http://127.
 
 ## 存档说明
 
-设置与进度保存在浏览器的 localStorage，按“浏览器 + 网站来源”隔离：`*.pages.dev`、`*.github.io` 与自定义域名之间不会同步。
+设置与进度保存在浏览器的 localStorage，按“浏览器 + 网站来源”隔离；更换站点域名时不会自动同步。

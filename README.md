@@ -68,7 +68,6 @@ node scripts/sfx-check.mjs      # dev-only (needs `npx vite --port 5199`): rende
 The game is a static site and works at a root path or under a repository sub-path.
 
 - **GitHub Pages:** push to `main` with Pages set to "GitHub Actions". The workflow `.github/workflows/deploy.yml` builds with `BASE_PATH=/<repo>/`.
-- **Cloudflare Pages:** build command `npm run build`, output directory `dist`.
 
 See [docs/deploy.md](docs/deploy.md).
 
@@ -81,7 +80,7 @@ See [docs/deploy.md](docs/deploy.md).
 
 ## Made with Kiro
 
-The project was developed in Kiro IDE: steering rules, a Requirements-First spec (`.kiro/specs/protocol-ghost-mvp/`) that went through many revisions as the design changed, and a hook that runs the type check and tests after each agent turn. See [docs/kiro-usage.md](docs/kiro-usage.md) for what was actually used and how.
+The project was developed in Kiro IDE: steering rules, a Requirements-First spec (`.kiro/specs/protocol-ghost-mvp/`) that went through many revisions as the design changed, and a hook configured to run the type check and tests after each agent turn. The hook's actual activation has not yet been confirmed. See [docs/kiro-usage.md](docs/kiro-usage.md) for what was actually used and how.
 
 ## License
 

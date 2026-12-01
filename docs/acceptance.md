@@ -87,7 +87,7 @@
 - [x] 音效若提供，由用户操作启用，静音不影响解题。 —— 第一次点击后才创建 AudioContext；可关闭；sfx-check.mjs 离线测量。人耳未试听
 - [x] 横屏适合完整舞台，窄屏有实际可用的布局或明确提示，关键操作不被强制方向／全屏阻断。 —— layout-check.mjs 390 宽可用；不强制横屏或全屏
 - [x] 本地存储不可用或写入失败时仍可游玩；说明存档按浏览器与站点来源隔离，不承诺跨托管域名同步。 —— storage-check.mjs：localStorage 读写全部抛错时仍能开始并进入桌面，无页面报错；存档按站点来源隔离（docs/deploy.md）
-- [x] Cloudflare Pages 与 GitHub Pages 均有部署说明；本地静态兼容检查与真实平台部署验证分开记录。 —— docs/deploy.md；GitHub Pages 已实际部署，Cloudflare Pages 只有说明、未部署
+- [x] GitHub Pages 有部署说明；本地静态兼容检查与真实平台部署验证分开记录。 —— docs/deploy.md；GitHub Pages 已实际部署（唯一正式托管目标）
 
 ## 建议的有限性质验证
 

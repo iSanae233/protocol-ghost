@@ -106,8 +106,10 @@ try {
   console.log('localStorage 被禁用：', blocked);
   console.log('能进入桌面：', desk);
   console.log('problems:', problems.length ? problems : 'none');
-  console.log(desk && blocked && !problems.length ? 'PASSED' : 'FAILED');
+  if (!desk || !blocked || problems.length) throw new Error('Storage fallback check failed');
+  console.log('PASSED');
 } catch (e) {
+  process.exitCode = 1;
   console.error('FAILED', e.message);
 } finally {
   ws?.close();

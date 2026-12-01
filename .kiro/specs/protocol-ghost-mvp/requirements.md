@@ -5,7 +5,7 @@
 
 ## 简介
 
-Protocol Ghost 是面向 Kiroween Costume Contest 的纯静态网页网络故障解谜游戏。打开链接即可游玩，可托管到 Cloudflare Pages 或 GitHub Pages。游戏以全屏游戏舞台呈现，参考 https://ip-please.github.io/ 的呈现方式（全屏舞台、复古画面、剧情推进），但视觉、素材、叙事和文案全部原创。
+Protocol Ghost 是面向 Kiroween Costume Contest 的纯静态网页网络故障解谜游戏。打开链接即可游玩，正式托管目标为 GitHub Pages。游戏以全屏游戏舞台呈现，参考 https://ip-please.github.io/ 的呈现方式（全屏舞台、复古画面、剧情推进），但视觉、素材、叙事和文案全部原创。
 
 主角是已满 18 岁的大学生，暑假在家。家长出门上班前叮嘱“好好学习，少打游戏”，但主角已和同学约好今天一起开黑，要在家长回家前排查连不上的故障。主角访问普通游戏百科和线上活动网站。旧路由器里的“幽灵管家”启用了家庭安全策略并误伤正常网站，另有独立来源的外部网络干扰。玩家按“观察 → 证据 → 假设 → 实验 → 复测 → 复盘”的循环完成三个章节。
 
@@ -282,7 +282,7 @@ Protocol Ghost 是面向 Kiroween Costume Contest 的纯静态网页网络故障
 6. THE project SHALL 将构建通过与游戏通关、视觉检查分开报告。
 7. THE project SHALL 在公开前按当时官方规则核对参赛要求，并由所有者决定许可证。
 8. THE project SHALL 只在使用随机生成输入并断言性质时，才称其为 property-based testing。
-9. THE project SHALL 将本地静态兼容检查（根路径、仓库子路径）与 Cloudflare Pages、GitHub Pages 的真实平台部署验证分开记录；未实际部署的平台标为未验证。
+9. THE project SHALL 将本地静态兼容检查（根路径、仓库子路径）与 GitHub Pages 的真实平台部署验证分开记录。
 10. THE project SHALL 不声称具备离线能力，也不把本地开发服务器的检查当作生产构建验收。
 
 ### 需求 17：游戏舞台与连贯体验 [已定]
@@ -318,7 +318,7 @@ Protocol Ghost 是面向 Kiroween Costume Contest 的纯静态网页网络故障
 
 ### 需求 19：静态构建、基础路径与刷新 [已定，路由方案待定]
 
-**用户故事：** 作为项目所有者，我想用同一套源码部署到 Cloudflare Pages 和 GitHub Pages 的仓库子路径。
+**用户故事：** 作为项目所有者，我想使用 GitHub Pages 仓库子路径托管游戏，同时保留本地根路径预览。
 
 #### 验收标准
 
@@ -329,9 +329,9 @@ Protocol Ghost 是面向 Kiroween Costume Contest 的纯静态网页网络故障
 5. WHEN 玩家刷新页面或直接访问受支持的游戏入口，THE Game SHALL 正常加载，不因缺少服务器路由或 SPA rewrite 而出现 404。
 6. THE Game SHALL 以应用内状态切换场景；IF 需要可分享链接，THEN THE Game SHALL 使用 hash 路由。
 7. IF 页面被刷新，THEN THE Game SHALL 回到标题界面，并在存档可用时提供继续入口。 [建议]
-8. THE project SHALL 提供 Cloudflare Pages 与 GitHub Pages 的部署说明，包括构建命令、输出目录和 Base Path 设置。
+8. THE project SHALL 提供 GitHub Pages 的部署说明，包括构建命令、输出目录和 Base Path 设置。
 9. WHERE 提供 GitHub Actions 工作流，THE project SHALL 使用最小权限，并在编写时核对官方 action 的当前版本。
-10. THE project SHALL 不要求两个平台的构建产物字节完全一致。
+10. THE project SHALL 不要求本地根路径与正式仓库子路径的构建产物字节完全一致。
 
 ### 需求 20：输入与渐进增强 [已定]
 

@@ -4,7 +4,7 @@
 
 项目面向 Kiroween 的 Costume Contest：制作有辨识度、可读且服务于玩法的万圣节界面。核心是通过调查和对照实验理解网页连接故障。此文是已接受设计的交接摘要，不代表产品已实现或经主办方认可。
 
-用户已确定交付为可托管到 Cloudflare Pages 或 GitHub Pages 的网页版，打开链接即可玩。参考 https://ip-please.github.io/ 的全屏网页游戏呈现、复古美术和剧情开场；具体视觉、玩法素材与叙事原创。静态部署和交互要求见 `docs/web-delivery.md`。
+用户已确定交付为托管到 GitHub Pages 的网页版，打开链接即可玩。参考 https://ip-please.github.io/ 的全屏网页游戏呈现、复古美术和剧情开场；具体视觉、玩法素材与叙事原创。静态部署和交互要求见 `docs/web-delivery.md`。
 
 主角为已满 18 岁的大学生，暑假回家，家长上班。玩家想查看普通游戏百科、参加线上活动。
 

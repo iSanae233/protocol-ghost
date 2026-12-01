@@ -109,7 +109,7 @@ flowchart TD
 
 - `vite.config.ts` 从 `BASE_PATH` 读取 `base`（默认 `/`）。`scripts/check-base.mjs` 检查构建产物没有写死的根路径和外部资源。
 - GitHub Pages：`.github/workflows/deploy.yml`（最小权限，action 固定到 SHA，构建前跑类型检查与测试，`BASE_PATH=/<仓库名>/`）。
-- Cloudflare Pages：构建命令 `npm run build`，输出 `dist`，`BASE_PATH` 留空。详见 `docs/deploy.md`。
+- 本地根路径预览：构建命令 `npm run build`，输出 `dist`，`BASE_PATH` 留空。GitHub Pages 是唯一正式托管目标。详见 `docs/deploy.md`。
 
 ## 7. 测试
 

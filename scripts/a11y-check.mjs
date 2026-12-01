@@ -207,6 +207,7 @@ try {
   console.log('problems:', problems.length ? problems : 'none');
   console.log('DONE');
 } catch (e) {
+  process.exitCode = 1;
   console.error('FAILED', e.message);
   console.log('焦点不可见的元素：', [...noFocusRing]);
   console.log(JSON.stringify(axReport, null, 1));
