@@ -25,7 +25,9 @@ function scan(file) {
       else if (base !== '/' && !ref.startsWith(base)) bad.push(`${file}: 未带 base 的引用 ${ref}`);
     }
   }
-  for (const m of text.matchAll(/https?:\/\/[^\s"'`)<>]+/g)) {
+  // 分享卡片（og:/twitter:）里的地址只给社交平台抓取，页面本身不会加载
+  const loaded = text.replace(/<meta (?:property|name)="(?:og|twitter):[^>]*>/g, '');
+  for (const m of loaded.matchAll(/https?:\/\/[^\s"'`)<>]+/g)) {
     const u = m[0];
     // 命名空间与文档链接不会被请求；只报告可能被加载的外部资源。
     // 游戏里显示的虚构网址使用保留域名 .test（永远不会解析到真实网络），它们只是文字，不是资源。

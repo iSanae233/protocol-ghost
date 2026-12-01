@@ -3090,3 +3090,7 @@ html.reduced *::after {
   outline: 3px solid rgba(107, 79, 160, 0.6);
   outline-offset: 1px;
 }
+/* 驱散动画在复盘窗口后面散开，不盖住结果卡片（v16） */
+.haunt-fx.fx-dispel {
+  z-index: 95;
+}

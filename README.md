@@ -10,6 +10,11 @@ Every website, network and failure in the game is **simulated**. The game never 
 
 **Play:** https://isanae233.github.io/protocol-ghost/ · **Source:** https://github.com/iSanae233/protocol-ghost
 
+| | |
+| --- | --- |
+| ![Day 3: developer tools show the QUIC fallback and a script blocked by an extension](docs/screenshots/devtools.png) | ![Day 7: the hosts file left behind by a focus app](docs/screenshots/hosts.png) |
+| ![Debrief: three stars and the one-line explanation](docs/screenshots/debrief.png) | ![Ending: ten ghosts and the star summary](docs/screenshots/ending.png) |
+
 ## The ten days
 
 | Day | What breaks | What you learn |
@@ -54,6 +59,7 @@ node scripts/layout-check.mjs   # dev-only: English/Chinese, desktop/phone scree
 node scripts/contrast.mjs       # dev-only: WCAG contrast ratios of the main color pairs
 PG_LOCALE=en node scripts/shoot.mjs   # dev-only: the same real-input playthrough in the English UI
 node scripts/a11y-check.mjs     # dev-only: keyboard-only playthrough of day 1, accessibility tree and live-region announcements
+node scripts/storage-check.mjs  # dev-only: the game still starts when localStorage is blocked
 node scripts/sfx-check.mjs      # dev-only (needs `npx vite --port 5199`): renders every sound offline, measures levels, writes WAV files
 ```
 

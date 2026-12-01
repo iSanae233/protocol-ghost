@@ -1,4 +1,13 @@
 # 进度记录
+## 2026-12-01：提交前的完善
+- GitHub 仓库：About 填上在线地址，加了话题标签（kiroween、kiro、game、browser-game、networking、puzzle、halloween、react、typescript）。
+- README 加了 4 张当前版本的英文截图（第三天开发者工具、第七天 hosts、复盘、结局）；删掉 `docs/screenshots/` 里三张过时截图（其中一张是已删除的笔记功能）。
+- `index.html` 加了页面描述与分享卡片（Open Graph、Twitter）；分享图 `public/og.png`（1200×630，英文标题页）。分享卡片里的地址写的是 GitHub Pages 的线上地址。`check-base.mjs` 不再把分享卡片里的图片地址当成外部资源。
+- 复盘的驱散动画改到复盘窗口后面，不再盖住结果卡片（截图确认）。
+- 英文标题页提示里的 “judge mode” 改为与设置项一致的 “Unlock all days”。
+- 新增 `scripts/storage-check.mjs`：localStorage 读写全部抛错时，游戏仍能开始并进入桌面，无页面报错。
+- `docs/acceptance.md` 逐条对照：63 条里 62 条打勾并注明检查方式；“首次进入的玩家能找到目标”需要真人试玩，保持未勾。部分打勾项写明了没覆盖到的部分（只用键盘走过第一天、没在真手机上试、音效没人耳试听、Cloudflare 未部署）。
+- `docs/halloween-direction.md` 开头说明当前实现与最初的隐喻对象方案不同。
 ## 2026-11-27：部署到 GitHub Pages
 - 仓库：https://github.com/iSanae233/protocol-ghost（公开）。在线地址：https://isanae233.github.io/protocol-ghost/
 - 用 `gh` 把仓库的 Pages 来源设为 GitHub Actions，推送 `main` 后工作流首次运行成功：类型检查、测试、构建、资源路径检查、部署全部通过。

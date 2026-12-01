@@ -1059,7 +1059,7 @@ export const en: Record<Key, string> = {
   'deb.wifi.short': "The running microwave jammed the 2.4GHz Wi-Fi and voice kept dropping packets. Switching to 5GHz or turning it off fixed it.",
   'deb.clock.short': "A power cut reset the computer to 2009, so every certificate looked \"not yet valid\". Syncing the clock fixed it.",
   'deb.phish.short': "The link in the chat was a look-alike, m.cornmunity.test. Opening the real community from a bookmark got you the skin.",
-  'title.judgeHint': "Short on time? Turn on judge mode in Settings to jump to any day.",
+  'title.judgeHint': "Short on time? Turn on \"Unlock all days\" in Settings to jump to any day.",
   'day.hosts.num': "Day 7",
   'day.hosts.title': "The wiki is down again",
   'day.portal.num': "Day 8",
