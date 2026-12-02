@@ -95,16 +95,3 @@ See the [English and Chinese Kiro usage record](docs/kiro-usage.md) for concrete
 ## License
 
 MIT. Copyright (c) 2026 Sanae ([@iSanae233](https://github.com/iSanae233)). See [LICENSE](LICENSE).
-
----
-
-## 中文说明
-
-暑假在家，约好了和同学开黑，可家里的网络好像闹鬼了。妈妈每天出门前都叮嘱“好好学习，少打游戏”。你要在她回家前，用浏览器、命令提示符和路由器后台找出捣乱的“幽灵”并修好。
-
-- 十天、十种故障：家庭 DNS 过滤、TLS 阶段中断、QUIC 回退与浏览器扩展拦截、Wi-Fi 干扰、电脑时钟与证书、仿冒网站、hosts 文件残留、连错 Wi-Fi 与登录页、残留的系统代理、带宽被占满。
-- 真正完成任务才算通关；原因在复盘里揭晓，并按“完成 / 精准修复 / 有依据”给三颗星。
-- 怪谈手册收集 31 张概念卡片；群聊里有 Galgame 式的对话选项。
-- 所有网站和网络都是模拟的，游戏不会访问真实网络。
-
-本地运行：`npm ci && npm run dev`。部署见 [docs/deploy.md](docs/deploy.md)。
