@@ -8,7 +8,11 @@ Each day, Mom leaves for work ("study hard, go easy on the games"), your friends
 
 Every website, network and failure in the game is **simulated**. The game never contacts the real internet.
 
-**Play:** https://isanae233.github.io/protocol-ghost/ · **Source:** https://github.com/iSanae233/protocol-ghost
+**Play:** https://isanae233.github.io/protocol-ghost/
+
+**Source:** https://github.com/iSanae233/protocol-ghost
+
+**Demo video:** [Watch the Kiroween 2026 demo on YouTube](https://youtu.be/Tdn2iskyGYs) — narrated gameplay covering Days 1 and 3, with English captions and an overview of the Kiro workflow.
 
 | | |
 | --- | --- |
@@ -80,7 +84,13 @@ See [docs/deploy.md](docs/deploy.md).
 
 ## Made with Kiro
 
-The project was developed in Kiro IDE: steering rules, a Requirements-First spec (`.kiro/specs/protocol-ghost-mvp/`) that went through many revisions as the design changed, and a hook configured to run the type check and tests after each agent turn. The hook's actual activation has not yet been confirmed. See [docs/kiro-usage.md](docs/kiro-usage.md) for what was actually used and how.
+The project was developed in Kiro IDE with a requirements-first workflow:
+
+- **Specs:** [requirements, design and implementation tasks](.kiro/specs/protocol-ghost-mvp/) organized the game as it grew to ten days. The revision history records changes to the story, interface, learning goals and delivery requirements.
+- **Steering:** [persistent project rules](.kiro/steering/project.md) kept the game focused on static web delivery, fully simulated networking and evidence-based explanations. For example, Day 2 does not treat a single connection reset as proof of who caused it.
+- **Hook:** a [configured Stop hook](.kiro/hooks/check-on-stop.json) runs TypeScript checking and deterministic tests when triggered. Its actual automatic activation has not yet been confirmed; the configuration is not evidence of a successful automatic run.
+
+See the [English and Chinese Kiro usage record](docs/kiro-usage.md) for concrete examples, recorded verification work and the limits of what has been confirmed.
 
 ## License
 
